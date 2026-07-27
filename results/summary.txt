@@ -1,0 +1,8 @@
+Exact expected pull counts
+==========================
+Old rule, 1 target: 107.802007
+Old rule, 2 distinct targets: 192.633959
+New rule, 1 target: 90.072269
+New rule, 2 distinct targets: 180.144538
+
+Assumptions: old-rule points carry across a pool switch; new-rule pity resets immediately after obtaining a target. Under the new rule, pull 100 has target probability exactly 0.5 and pull 200 is guaranteed.
