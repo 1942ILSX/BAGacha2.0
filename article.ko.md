@@ -36,7 +36,7 @@ E[T^2]=\sum_{n=0}^{\infty}(2n+1)P(T>n)
 $$
 
 $$
-\operatorname{Var}(T)=E[T^2]-E[T]^2.
+\mathrm{Var}(T)=E[T^2]-E[T]^2.
 $$
 
 ### 기존 규칙
@@ -53,7 +53,7 @@ $$
 
 $$
 E[T_1^2]=\sum_{n=0}^{199}(2n+1)q^n=16670.716831,\qquad
-\operatorname{Var}(T_1)\approx5049.444.
+\mathrm{Var}(T_1)\approx5049.444.
 $$
 
 200회 전 두 UP을 얻으려면 자연 획득이 최소 두 번 필요하다.
@@ -77,7 +77,7 @@ $$
 
 $$
 E[T_2^2]=44973.267257,\qquad
-\operatorname{Var}(T_2)=7865.425216.
+\mathrm{Var}(T_2)=7865.425216.
 $$
 
 ### 새 규칙
@@ -116,8 +116,8 @@ E[X]=90.072269,\qquad E[T_2]=2E[X]=180.144538
 $$
 
 $$
-\operatorname{Var}(X)=3444.648118,\qquad
-\operatorname{Var}(T_2)=6889.296236.
+\mathrm{Var}(X)=3444.648118,\qquad
+\mathrm{Var}(T_2)=6889.296236.
 $$
 
 ### 주요 지점

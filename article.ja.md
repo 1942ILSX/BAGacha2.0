@@ -38,7 +38,7 @@ E[T^2]=\sum_{n=0}^{\infty}(2n+1)P(T>n)
 $$
 
 $$
-\operatorname{Var}(T)=E[T^2]-E[T]^2.
+\mathrm{Var}(T)=E[T^2]-E[T]^2.
 $$
 
 ### 旧ルール
@@ -58,7 +58,7 @@ E[T_1^2]=\sum_{n=0}^{199}(2n+1)q^n=16670.716831
 $$
 
 $$
-\operatorname{Var}(T_1)\approx5049.444.
+\mathrm{Var}(T_1)\approx5049.444.
 $$
 
 200回より前に2人を得るには、自然排出が最低2回必要である。
@@ -87,7 +87,7 @@ E[T_2^2]=\sum_{n=0}^{199}(2n+1)(q^n+npq^{n-1})
 $$
 
 $$
-\operatorname{Var}(T_2)=7865.425216.
+\mathrm{Var}(T_2)=7865.425216.
 $$
 
 ### 新ルール
@@ -129,11 +129,11 @@ $$
 
 $$
 E[X^2]=11557.661761,\qquad
-\operatorname{Var}(X)=3444.648118
+\mathrm{Var}(X)=3444.648118
 $$
 
 $$
-\operatorname{Var}(T_2)=2\operatorname{Var}(X)=6889.296236.
+\mathrm{Var}(T_2)=2\mathrm{Var}(X)=6889.296236.
 $$
 
 ### 主要ポイント
