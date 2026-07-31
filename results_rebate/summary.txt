@@ -1,0 +1,16 @@
+Rebate gacha exact results (budget = paid pulls)
+=================================================
+
+Scenario                          E[T1]     E[T2]   Var(T1)   Var(T2)  Q50(T1) Q50(T2)
+Old rule                          107.802   192.634  5049.444  7865.425       99      200
+New · no rebate                    90.072   180.145  3444.648  6889.296       99      175
+Free · draw only                   86.352   168.889  3093.153  6272.567       89      157
+Free · + pity                      80.842   155.845  2408.304  4683.730       89      150
+Free · + rebate                    85.715   166.065  3020.407  6100.968       89      149
+Final new rule                     79.008   151.286  2124.185  4282.201       89      140
+
+Paid-pull triggers when free pulls do NOT count: [70, 130, 150, 170, 270, 330, 350, 370]
+Paid-pull triggers when free pulls DO count:     [70, 120, 130, 140, 230, 280, 290, 300]
+
+Free pulls that hit a target always reset pity immediately.
+A free pull not counted toward pity rolls only at the base target rate and leaves pity unchanged on failure.
